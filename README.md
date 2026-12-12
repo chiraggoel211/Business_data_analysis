@@ -1,5 +1,3 @@
-# Business_data_analysis
-
 # Business Data Analysis Using SQL
 
 ## Project Overview
